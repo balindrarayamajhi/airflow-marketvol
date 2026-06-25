@@ -184,7 +184,7 @@ The guide includes:
 - Validating the generated files using the Hadoop NameNode Web UI
 - Screenshots for every validation step
 
-📄 **Validation Documentation**
+**Validation Documentation**
 
 See the complete guide here:
 
